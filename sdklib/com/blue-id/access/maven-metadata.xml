@@ -3,11 +3,11 @@
   <groupId>com.blue-id</groupId>
   <artifactId>access</artifactId>
   <versioning>
-    <latest>12.65.0</latest>
-    <release>12.65.0</release>
+    <latest>12.67.0</latest>
+    <release>12.67.0</release>
     <versions>
-      <version>12.65.0</version>
+      <version>12.67.0</version>
     </versions>
-    <lastUpdated>20261014114230</lastUpdated>
+    <lastUpdated>20261208171335</lastUpdated>
   </versioning>
 </metadata>
