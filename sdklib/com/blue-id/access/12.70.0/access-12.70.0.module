@@ -3,7 +3,7 @@
   "component": {
     "group": "com.blue-id",
     "module": "access",
-    "version": "12.69.0",
+    "version": "12.70.0",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -40,13 +40,13 @@
       ],
       "files": [
         {
-          "name": "access-12.69.0.aar",
-          "url": "access-12.69.0.aar",
-          "size": 5191854,
-          "sha512": "ff1c6900a051de4213ef0556c3901be3e7efaeea7e02b612fbe7c826e7e3914369c4e85841fc6730284f4f3d80cfcc8ad77bb8bc205257760e058db6612b2486",
-          "sha256": "872254c81828e80463211c923b5d4c61fce07b0642e59c3f9774e387938f4896",
-          "sha1": "78b4aa24004e9f28a59681eecada326357e4aba3",
-          "md5": "c1ace5bc6b986742b4470da0f747bc07"
+          "name": "access-12.70.0.aar",
+          "url": "access-12.70.0.aar",
+          "size": 5213931,
+          "sha512": "986eaf7685092f21d1a9f1404682f2def7e5b4d3be563763864789b20ac0548a1b62bbe688dd7571240bda3fbda63883708451020e0a09dad99eebe095242e73",
+          "sha256": "29ab4f6a61254ed845316452b836956e527b1ce6af31f62a4fa35faa29404e6c",
+          "sha1": "f83a18eb95d6b16fde99e4605190a16ee31ca72e",
+          "md5": "3ef541655e1b02d207d77aa273948858"
         }
       ]
     },
@@ -365,13 +365,13 @@
       ],
       "files": [
         {
-          "name": "access-12.69.0.aar",
-          "url": "access-12.69.0.aar",
-          "size": 5191854,
-          "sha512": "ff1c6900a051de4213ef0556c3901be3e7efaeea7e02b612fbe7c826e7e3914369c4e85841fc6730284f4f3d80cfcc8ad77bb8bc205257760e058db6612b2486",
-          "sha256": "872254c81828e80463211c923b5d4c61fce07b0642e59c3f9774e387938f4896",
-          "sha1": "78b4aa24004e9f28a59681eecada326357e4aba3",
-          "md5": "c1ace5bc6b986742b4470da0f747bc07"
+          "name": "access-12.70.0.aar",
+          "url": "access-12.70.0.aar",
+          "size": 5213931,
+          "sha512": "986eaf7685092f21d1a9f1404682f2def7e5b4d3be563763864789b20ac0548a1b62bbe688dd7571240bda3fbda63883708451020e0a09dad99eebe095242e73",
+          "sha256": "29ab4f6a61254ed845316452b836956e527b1ce6af31f62a4fa35faa29404e6c",
+          "sha1": "f83a18eb95d6b16fde99e4605190a16ee31ca72e",
+          "md5": "3ef541655e1b02d207d77aa273948858"
         }
       ]
     }
