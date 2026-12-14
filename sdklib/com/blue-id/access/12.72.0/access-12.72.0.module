@@ -3,7 +3,7 @@
   "component": {
     "group": "com.blue-id",
     "module": "access",
-    "version": "12.71.0",
+    "version": "12.72.0",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -40,13 +40,13 @@
       ],
       "files": [
         {
-          "name": "access-12.71.0.aar",
-          "url": "access-12.71.0.aar",
-          "size": 5215806,
-          "sha512": "b47a141e95558151be3d038b0c9cc6b7c6b3bdf6c972c5ed5cff187c17094f6ea89edaf8b67bfe9586398362cdad2d0710f436146cf6cb1acca2e52a219e82dc",
-          "sha256": "34040d500d9e9ae904f3e8cc0672d7ab571ac392799190a471b6d2dab821ab02",
-          "sha1": "863e01eb10b41bd8126b213cec63ab06014f6d46",
-          "md5": "36db12e1feaf1b4aff05771fd6364cbc"
+          "name": "access-12.72.0.aar",
+          "url": "access-12.72.0.aar",
+          "size": 5238558,
+          "sha512": "56e499cc6a5b7dcd2d1df1d78a675ef385047a06a1c1767cfe81d99b540ae632cd962dc9c6833e9b1a282a7e145dfeaa2fecbd4d5377594a61ce91bcf0b0a84d",
+          "sha256": "4b56eeac0ad092cb4161008970f63239fde9fcaa98c8ffe10d4cee65f60b343b",
+          "sha1": "5d087f855a6498cdf078f29f20a884443e12520e",
+          "md5": "ee3c8d162e6962ba062cdf458b12e40d"
         }
       ]
     },
@@ -227,14 +227,14 @@
           "group": "com.google.protobuf",
           "module": "protobuf-java",
           "version": {
-            "requires": "4.36.2"
+            "requires": "4.37.0"
           }
         },
         {
           "group": "com.google.protobuf",
           "module": "protobuf-java-util",
           "version": {
-            "requires": "4.36.2"
+            "requires": "4.37.0"
           }
         },
         {
@@ -365,13 +365,13 @@
       ],
       "files": [
         {
-          "name": "access-12.71.0.aar",
-          "url": "access-12.71.0.aar",
-          "size": 5215806,
-          "sha512": "b47a141e95558151be3d038b0c9cc6b7c6b3bdf6c972c5ed5cff187c17094f6ea89edaf8b67bfe9586398362cdad2d0710f436146cf6cb1acca2e52a219e82dc",
-          "sha256": "34040d500d9e9ae904f3e8cc0672d7ab571ac392799190a471b6d2dab821ab02",
-          "sha1": "863e01eb10b41bd8126b213cec63ab06014f6d46",
-          "md5": "36db12e1feaf1b4aff05771fd6364cbc"
+          "name": "access-12.72.0.aar",
+          "url": "access-12.72.0.aar",
+          "size": 5238558,
+          "sha512": "56e499cc6a5b7dcd2d1df1d78a675ef385047a06a1c1767cfe81d99b540ae632cd962dc9c6833e9b1a282a7e145dfeaa2fecbd4d5377594a61ce91bcf0b0a84d",
+          "sha256": "4b56eeac0ad092cb4161008970f63239fde9fcaa98c8ffe10d4cee65f60b343b",
+          "sha1": "5d087f855a6498cdf078f29f20a884443e12520e",
+          "md5": "ee3c8d162e6962ba062cdf458b12e40d"
         }
       ]
     }
